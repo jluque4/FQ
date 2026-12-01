@@ -145,7 +145,7 @@ A cada bloc hi ha una **llegenda de codis** i una **taula de resultats del centr
 | Curs | MA | VO | VE | PS | M | Total | CG-PAU | CG-PAU |
 |:---:|:---:|:---:|:---:|:---:|---:|:---:|:---:|:---:|
 | 2025–2026 | 1.47 | 2.13 | 1.51 | 0.57 | **1.42**| **5.68** | **1.57** | **6.28** |
-| 2026–2027 | — | — | — | — | — | — | **1.68** | **6.73** |
+| 2026–2027 | 1.78 | 2.11 | 2.03 | 1.15 | **1.77** | **7.07** | **1.68** | **6.73** |
 
 **Problemes PAU — convocatòria ordinària**
 
